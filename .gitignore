@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+*.env
+!.env.example
+service-account*.json
+credentials*.json
+token*.json
+
+# Local run artifacts
+.tmp/
+*.candidates.json
+*.keepers.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store

@@ -1,0 +1,12 @@
+# Core scanning + scoring
+requests>=2.31
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+anthropic>=0.69          # LLM-as-judge scoring step (score.py)
+
+# Optional Google Sheet output backend (scan/score run fine without these)
+google-api-python-client>=2.100
+google-auth>=2.23
+
+# Tests
+pytest>=7.4
